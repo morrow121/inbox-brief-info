@@ -1,0 +1,9 @@
+# Inbox Brief privacy policy
+
+Inbox Brief is a personal app with one user, its author.
+
+- It reads Gmail messages and adds labels to them. It does not send or delete mail.
+- Selected email content is sent to Anthropic's Claude to write a weekly summary.
+- Summaries are stored on the author's private server.
+- Data is not sold, used for advertising, or shared with anyone else.
+- Access can be revoked at any time from Google Account settings.
